@@ -143,6 +143,109 @@ Two pre-registered studies, each built solo at an Apart Research sprint, on how 
 
 <br/>
 
+## 🧩 Other notable projects
+
+### 📚 NexusDocs &nbsp;·&nbsp; <sub>ask your documents, get cited answers</sub>
+
+<table><tr>
+<td width="56%" valign="top">
+<a href="https://github.com/Asha0509/Nexus_Docs"><img src="assets/shot-nexusdocs.svg" alt="NexusDocs document library" width="100%"/></a>
+</td>
+<td width="44%" valign="top">
+
+**In plain words:** drop in PDFs, Word files and notes, sort them into folders, and ask questions in plain English. Answers come only from your files, with the source file and passage under each one.
+
+- Says so when your documents **don't contain the answer**, instead of guessing
+- **Folder scoping** at retrieval time, so unrelated documents never leak in
+- Local embeddings: only the question and 5 passages ever reach the model
+- Right document ranked first on **9/10** checks; **33 ms** median search
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/Nexus_Docs)
+
+</td></tr></table>
+
+`Python` `FastAPI` `LangChain` `ChromaDB` `sentence-transformers` `Next.js` `TypeScript` `Tailwind`
+
+### 📈 Since &nbsp;·&nbsp; <sub>a watchlist that answers "what did I miss?"</sub> &nbsp; 🏆 <sub>Code by Groww 2026 finalist</sub>
+
+<table><tr>
+<td width="44%" valign="top">
+
+**In plain words:** instead of a wall of red and green prices, it tells you what meaningfully changed since *you* last looked, and stays quiet about everything else.
+
+- **Price lie fixed:** a 1:10 stock split reads -0.1%, not a -90% crash
+- **Staleness lie fixed:** a closed market reads *closed*; only silence during market hours is flagged as a broken feed
+- **Personal baseline:** "I looked" moves your own watermark; at most 5 cards, biggest move first
+- Real Yahoo prices for Indian stocks; a deliberately naive version kept to show why it's wrong; **52 tests**
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/Groww_Hackathon)
+
+</td>
+<td width="56%" valign="top">
+<a href="https://github.com/Asha0509/Groww_Hackathon"><img src="assets/shot-since.svg" alt="Since watchlist showing a stock split adjusted to -0.1% instead of -90%" width="100%"/></a>
+</td>
+</tr></table>
+
+`Python` `FastAPI` `SQLite (WAL)` `httpx` `pytest` `HTML/CSS/JS`
+
+### 🧘 YogaAlign &nbsp;·&nbsp; <sub>which pose am I in, and what should I fix?</sub> &nbsp; 💼 <sub>AptPath internship</sub>
+
+<table><tr>
+<td width="56%" valign="top">
+<a href="https://github.com/Asha0509/YogaAlign"><img src="assets/shot-yogaalign.svg" alt="YogaAlign pose analysis result" width="100%"/></a>
+</td>
+<td width="44%" valign="top">
+
+**In plain words:** upload a yoga video or turn on your webcam; it names the pose, checks whether you held it, and gives one thing to fix.
+
+- MediaPipe body landmarks into SVM and Random Forest pose classifiers
+- Works from an ordinary phone video or laptop webcam
+- **~36 ms per frame** on video; **61 ms** median live round trip
+- Write-up states plainly what it can't do yet (e.g. frames that aren't a held pose)
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/YogaAlign)
+
+</td></tr></table>
+
+`Python` `Flask` `OpenCV` `MediaPipe` `scikit-learn`
+
+<table><tr>
+<td width="50%" valign="top">
+
+#### 🏠 A2S – Aesthetics To Spaces
+<sub>HyKr Build Challenge, May 2026 · team project with Ruchira Chowdary</sub>
+
+**In plain words:** builders embed it on their project pages so homebuyers can design each room with AI staging, Vastu checks and a priced, swappable furniture list.
+
+- Spring Boot backend: Spring Security + OAuth, JPA on PostgreSQL, cached catalog, rate limiting
+- Python AI service: img2img room staging with fallbacks, YOLO + LLM Vastu scoring
+- React + Three.js 3D walkthrough; Docker Compose + Caddy deploy
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/A2S-MVP-Hykr) [![Org](https://img.shields.io/badge/A2S-Beta-a78bfa?style=flat-square&logo=github)](https://github.com/AestheticsToSpaces/A2S_Beta)
+
+`Spring Boot` `PostgreSQL` `React` `Three.js` `Flask` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛒 Multi-tenant E-commerce API
+<sub>Spring Boot + React</sub>
+
+**In plain words:** one backend where many sellers list products on a shared platform and customers keep carts, place orders and pay.
+
+- 10 controllers and 9 JPA entities for tenants, catalogue, cart, orders and payments
+- Order lines keep the price at purchase, so later changes don't rewrite history
+- Stripe payment intents, so card data never touches the server; React client is an early scaffold
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/Ecommerce_FullStack)
+
+`Spring Boot` `JPA` `MySQL` `Stripe` `React`
+
+</td>
+</tr></table>
+
+<br/>
+
 ## 🏆 Recognition & leadership
 
 <img src="assets/achievements.svg" width="100%" alt="Finalist, Code by Groww 2026, 9 finalists from 2,900+ registrations. Top 0.5%, Flipkart GRiD 8.0, Round 3 of 400,000+ applicants. 3-star CodeChef, 850+ problems. Paper at ICIARD 2024, Thailand. Co-founder of the A.S.P.I.R.E AI club, 9 events, 100+ students, a 200+ person contest."/>
@@ -166,20 +269,6 @@ Two pre-registered studies, each built solo at an Apart Research sprint, on how 
 <div align="center">
 <img src="assets/skills.svg" alt="Toolbox by category: languages, web and APIs, ML and data, LLM and agents, quality and DevOps, databases" width="100%"/>
 </div>
-
-<details>
-<summary><b>More projects</b></summary>
-<br/>
-
-- **[A2S – Aesthetics To Spaces](https://github.com/AestheticsToSpaces/A2S_Beta)** · [HyKr Build Challenge MVP](https://github.com/Asha0509/A2S-MVP-Hykr): AI interior design for homebuyers. Spring Boot backend (Spring Security + OAuth, JPA on PostgreSQL, cached catalog, rate limiting), Python AI service with image fallbacks, React + Three.js 3D walkthrough, Docker Compose. 28,000+ products.
-- **[NexusDocs](https://github.com/Asha0509/Nexus_Docs)**: chat with your PDFs and notes; every answer cites its source passage. FastAPI, LangChain, ChromaDB, Next.js.
-- **[YogaAlign](https://github.com/Asha0509/YogaAlign)**: yoga pose classification from video or webcam (AptPath internship). Flask, OpenCV, MediaPipe.
-- **[Since](https://github.com/Asha0509/Groww_Hackathon)**: smart market watchlist, Code by Groww 2026 finalist project.
-- **[Multi-tenant E-commerce API](https://github.com/Asha0509/Ecommerce_FullStack)**: Spring Boot + JPA backend with carts, orders and Stripe payment intents.
-
-</details>
-
-<br/>
 
 ## 📊 GitHub
 
