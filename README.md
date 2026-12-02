@@ -13,7 +13,7 @@
 
 <br/>
 
-> **I build AI systems you can check, not just demo.** Every project below is deployed, has a test suite, a published evaluation and an honest write-up of what did not work. Models write the words; plain, tested code makes the decisions that have to be right.
+> **I build AI systems you can check, not just demo.** Every flagship project below is deployed, has a test suite, a published evaluation and an honest write-up of what did not work. Models write the words; plain, tested code makes the decisions that have to be right.
 
 <img src="assets/code.svg" width="100%" alt="asha.py: open to AI/ML and SDE roles in 2027. class Asha(Engineer) builds AI you can check. Stack: agents, RAG, MCP, evals, FastAPI, Spring Boot. Shipped Retry Allocator, VidyutDrishti and HealthAI. Research: Apart model-swap study. Wins: Code by Groww finalist, Flipkart GRiD top 0.5%. decide() uses deterministic tested rules; explain() uses an LLM with a template fallback. Running it prints 3 systems live, 0 rule violations, 0.93 recall, 100% red flags caught."/>
 
@@ -61,7 +61,7 @@ Each app is live and opens with a built-in guided tour of every page.
 
 - **4 independent checks**: transformer balance, own history, peers, Isolation Forest
 - **0.82 precision · 0.93 recall · F1 0.87** on 20 unseen networks, recall gated in CI
-- Tool-calling **copilot** + **MCP server** over 8 read-only tools (**0 invented meter ids**)
+- Multi-turn tool-calling **copilot** + **MCP server** over 8 read-only tools; evals count any invented meter id as an error
 - Checked against **real London smart-meter data** (realism 61% → 84%)
 
 [![Live](https://img.shields.io/badge/Live-demo-a78bfa?style=flat-square)](https://vidyutdrishti.onrender.com) [![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/VidyutDrishti)
