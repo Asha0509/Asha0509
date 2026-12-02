@@ -145,7 +145,7 @@ Two pre-registered studies, each built solo at an Apart Research sprint, on how 
 
 ## 🧩 Other notable projects
 
-### 📚 NexusDocs &nbsp;·&nbsp; <sub>ask your documents, get cited answers</sub>
+### 📚 NexusDocs &nbsp;·&nbsp; <sub>ask your documents, get cited answers</sub> &nbsp; 🎓 <sub>Ananya's Atlassian Mentorship project</sub>
 
 <table><tr>
 <td width="56%" valign="top">
@@ -257,7 +257,7 @@ Two pre-registered studies, each built solo at an Apart Research sprint, on how 
 | | |
 |---|---|
 | 💼 **AptPath** · AI/ML Development Intern · Jul – Aug 2025 | Built [YogaAlign](https://github.com/Asha0509/YogaAlign): MediaPipe landmarks → SVM and Random Forest classifiers for yoga poses from video and live camera |
-| 🎓 **Ananya's Atlassian Mentorship** · DSA & Backend · Nov 2025 – May 2026 | 6-month mentorship in distributed system design, OOP and team Git workflows |
+| 🎓 **Ananya's Atlassian Mentorship** · DSA & Backend · Nov 2025 – May 2026 | 6-month mentorship in distributed system design, OOP and team Git workflows; built [NexusDocs](https://github.com/Asha0509/Nexus_Docs) as the mentorship project |
 | 🌍 **Aspire Leaders Program** · Aspire Institute (Harvard-affiliated) | Global leadership development, completed March 2025 |
 
 </details>
