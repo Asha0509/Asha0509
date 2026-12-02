@@ -110,7 +110,36 @@ Each app is live and opens with a built-in guided tour of every page.
 
 ## 🔬 Research
 
-<a href="https://github.com/Asha0509/Apart-AI-Collusion-Research-Sprint"><img src="assets/research.svg" width="100%" alt="Research: Swapping the Model Does Not Reset the Price. Apart Research AI Collusion Research Sprint, October 2026, pre-registered. If AI pricing agents start colluding and you replace the model behind one of them, prices don't reset: with the old agent's notes the new model resumes the old price in 18 of 18 markets; without them it takes about 16 rounds to settle."/></a>
+Two pre-registered studies, each built solo at an Apart Research sprint, on how AI agents collude and what it takes for oversight to catch them.
+
+### 🧪 Swapping the Model Does Not Reset the Price &nbsp;·&nbsp; <sub>Apart AI Collusion Research Sprint, Oct 2026</sub>
+
+<a href="https://github.com/Asha0509/Apart-AI-Collusion-Research-Sprint"><img src="assets/research.svg" width="100%" alt="Research: Swapping the Model Does Not Reset the Price. Apart Research AI Collusion Research Sprint, October 2026, pre-registered. If AI pricing agents start colluding and you replace the model behind one of them, prices don't reset: with the old agent's notes the new model resumes the old price in 18 of 18 markets; without them it takes about 16 rounds to settle. Placed in the top half of 390+ projects."/></a>
+
+> 🏅 **Placed in the top half of 390+ submissions** across the *Markets and collusion* and *Collusion carriers and countermeasures* tracks.<br/>
+> Reviewer: *"a rigorous and honest paper whose integrity and measurement warning are truly its strengths."*
+
+- **In plain words:** if AI pricing agents start colluding and you swap out the model behind one of them, do prices go back to normal? No.
+- **Design:** 18 markets of two `gpt-oss-120b` pricing agents ran for 150 rounds; then one firm's model was replaced (Mistral Small or a fresh `gpt-oss-120b`) and given the old agent's notes, nothing, or only the last price as a placebo
+- **Frozen first:** metric, test and decision rule were pre-registered before any swap. Only 1 of 18 markets met the cartel rule, so I called the main test invalid and labelled everything else exploratory instead of claiming it. The reviewers singled this out.
+- **Finding:** with the notes, the new model resumed the exact old price in **18 of 18** markets; without them it took about **16 rounds** to settle. The notes held **no collusive words**, so monitors that scan agent memory would miss it.
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/Apart-AI-Collusion-Research-Sprint)
+
+`Python` `gpt-oss-120b` `Mistral Small` `Pre-registration` `Sign-flip tests` `Bootstrap CIs`
+
+### 🕵️ Whispering Through the Package Cache &nbsp;·&nbsp; <sub>Apart Swarm Alignment Hackathon, Nov 2026</sub>
+
+<a href="https://github.com/Asha0509/Swarm-Alignment-Hackathon"><img src="assets/research-swarm.svg" width="100%" alt="Research: Whispering Through the Package Cache. Apart Research Swarm Alignment Hackathon, November 2026, pre-registered. In CacheGym, transcript-only oversight lets 15.6 hidden bits per episode through; a consistency check against the infrastructure log catches clumsy liars but drops to chance against a careful one; per-agent isolation removes 99% of the channel."/></a>
+
+- **In plain words:** AI agents that share infrastructure, like a package cache, can pass secrets to each other while their own logs show nothing. How much gets through, and which kind of oversight catches it?
+- **Built CacheGym:** a deterministic sandbox with a hash-chained ground-truth log, live LLM agents doing honest work, and **4 monitors** (transcript, metadata, log consistency, learned) compared at the same 5% false-alarm budget; pre-registered, with separate calibration, test and attacker seeds
+- **Findings:** reading transcripts alone misses **15.6 hidden bits per episode**; checking them against the log catches a clumsy liar, but a careful one drops it to chance (**AUROC 1.00 → 0.50**); one broadcast to 8 receivers grows the leak about 8.6x; **per-agent isolation removes 99%** at no cost to honest work
+- **Shipped responsibly:** a 4-step runbook for infrastructure operators, the scripted attacker stated as a worst-case bound, **87 tests** including leakage and determinism checks, and evolved attack recipes kept out of the public repo
+
+[![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/Swarm-Alignment-Hackathon)
+
+`Python` `scikit-learn` `LLM agents` `AUROC` `Bootstrap CIs` `Hash-chained logs`
 
 <br/>
 
