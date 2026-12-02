@@ -198,9 +198,9 @@ Two pre-registered studies, each built solo at an Apart Research sprint, on how 
 
 **In plain words:** upload a yoga video or turn on your webcam; it names the pose, checks whether you held it, and gives one thing to fix.
 
-- MediaPipe body landmarks into SVM and Random Forest pose classifiers
+- MediaPipe body landmarks into SVM and Random Forest pose classifiers: **92% accuracy** across 15 poses and a **30%** latency cut during the internship
 - Works from an ordinary phone video or laptop webcam
-- **~36 ms per frame** on video; **61 ms** median live round trip
+- In the public repo: **~36 ms per frame** on video, **61 ms** median live round trip
 - Write-up states plainly what it can't do yet (e.g. frames that aren't a held pose)
 
 [![Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/Asha0509/YogaAlign)
